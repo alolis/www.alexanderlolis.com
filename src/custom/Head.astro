@@ -7,7 +7,26 @@ type Props = {
   title: string;
   description: string;
 };
+
+const googleAnalyticsId = "G-E0E61YEKD6";
 ---
+
+{
+  import.meta.env.PROD && (
+    <>
+      <script
+        is:inline
+        async
+        src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`}
+      />
+      <script is:inline define:vars={{ googleAnalyticsId }}>
+        window.dataLayer = window.dataLayer || []; function gtag() {
+        dataLayer.push(arguments); } gtag("js", new Date()); gtag("config",
+        googleAnalyticsId);
+      </script>
+    </>
+  )
+}
 
 <style is:global>
   /* Linked images that share a paragraph (the book covers) sit in a row. */
