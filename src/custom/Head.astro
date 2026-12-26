@@ -1,0 +1,18 @@
+---
+// Rendered in <head> on every page, after the theme's own tags. Add
+// your own tags here: analytics, site verification, extra <meta> or
+// <link>, stylesheets. This file is yours: AstroPaper never changes it
+// after release.
+type Props = {
+  title: string;
+  description: string;
+};
+---
+
+<style is:global>
+  /* Linked images that share a paragraph (the book covers) sit in a row. */
+  .app-prose p > a > img {
+    display: inline-block;
+    margin: 0 0.25rem 0.5rem 0;
+  }
+</style>
