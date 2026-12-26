@@ -1,0 +1,20 @@
+---
+// Rendered on each post page, after the share links and before the
+// previous/next links. Add comments, a newsletter form or an author bio
+// here; use `post` to skip some posts. This file is yours: AstroPaper
+// never changes it after release.
+import type { CollectionEntry } from "astro:content";
+
+type Props = {
+  post: CollectionEntry<"posts">;
+};
+---
+
+<div class="my-8 flex h-14 justify-center">
+  <iframe
+    src="https://embeds.beehiiv.com/4231c0b9-dfc2-4080-8342-88f399bc822f?slim=true"
+    data-test-id="beehiiv-embed"
+    title="Newsletter signup"
+    scrolling="no"
+    class="h-full w-[400px] max-w-full border-0 bg-transparent"></iframe>
+</div>
